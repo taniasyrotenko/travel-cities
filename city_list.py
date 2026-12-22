@@ -2,5 +2,7 @@ city_list = [
     'Paris',
     'London',
     'Rome',
-    'New York'
+    'New York',
+    'Tokyo',
+    'Barcelona'
 ]
